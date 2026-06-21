@@ -1,9 +1,5 @@
 import React from 'react';
 import { CountdownBoard } from './components/CountdownBoard';
-import { VideoPlayer } from './components/VideoPlayer';
-import { StrategyChecklist } from './components/StrategyChecklist';
-import { CopywriterGenerator } from './components/CopywriterGenerator';
-import { CardCanvasGenerator } from './components/CardCanvasGenerator';
 import { Heart, ExternalLink } from 'lucide-react';
 
 const App: React.FC = () => {
@@ -29,12 +25,6 @@ const App: React.FC = () => {
             </div>
           </div>
           
-          <div className="hidden sm:flex items-center gap-6 text-xs text-slate-400 font-semibold">
-            <a href="#video-section" className="hover:text-slate-200 transition-colors">宣傳影片</a>
-            <a href="#checklist-section" className="hover:text-slate-200 transition-colors">搶救清單</a>
-            <a href="#copywriter-section" className="hover:text-slate-200 transition-colors">複製文案</a>
-            <a href="#canvas-section" className="hover:text-slate-200 transition-colors">自製圖卡</a>
-          </div>
         </div>
       </header>
 
@@ -77,29 +67,6 @@ const App: React.FC = () => {
               🏅 作品位置：<span className="text-rose-400 font-semibold">No.489 第一頁往後算第二個作品</span>
             </div>
           </div>
-        </section>
-
-        {/* 第二區：多媒體播放器與互動 Checklist (Grid 排版) */}
-        <section className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-          <div id="video-section" className="scroll-mt-20">
-            <VideoPlayer />
-          </div>
-          <div id="checklist-section" className="scroll-mt-20">
-            <StrategyChecklist />
-          </div>
-        </section>
-
-        {/* 分割線 */}
-        <hr className="border-slate-900" />
-
-        {/* 第三區：文宣產生器 */}
-        <section id="copywriter-section" className="scroll-mt-20">
-          <CopywriterGenerator />
-        </section>
-
-        {/* 第四區：圖卡產生器 */}
-        <section id="canvas-section" className="scroll-mt-20">
-          <CardCanvasGenerator />
         </section>
 
       </main>
